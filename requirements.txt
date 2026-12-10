@@ -1,5 +1,5 @@
 # Streamlit for the front-end app
-streamlit==1.21.0
+streamlit==1.54.0
 # FastAPI for the backend API
 fastapi>=0.70
 
